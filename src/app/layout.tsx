@@ -1,10 +1,10 @@
-import type { Metadata } from 'next';
-import './globals.css';
-import { MSWProvider } from '@/components/MSWProvider';
+import type { Metadata } from "next";
+import "./globals.css";
+import { AppShell } from "@/components/AppShell";
 
 export const metadata: Metadata = {
-  title: 'Student Management Dashboard',
-  description: 'Frontend Developer Assessment',
+  title: "Student Management Dashboard",
+  description: "Frontend Developer Assessment",
 };
 
 export default function RootLayout({
@@ -15,7 +15,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body suppressHydrationWarning className="antialiased">
-        <MSWProvider>{children}</MSWProvider>
+        <AppShell>{children}</AppShell>
       </body>
     </html>
   );

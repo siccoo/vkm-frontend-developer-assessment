@@ -1,4 +1,4 @@
-# Frontend Developer Assessment
+# VKM Frontend Developer Assessment
 
 Student Management Dashboard assessment for the Frontend Developer role.
 
@@ -7,8 +7,8 @@ Student Management Dashboard assessment for the Frontend Developer role.
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/noelams/frontend-developer-assessment.git
-cd frontend-developer-assessment
+git clone https://github.com/siccoo/vkm-frontend-developer-assessment.git
+cd vkm-frontend-developer-assessment
 npm install
 ```
 

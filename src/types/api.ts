@@ -2,16 +2,21 @@ export interface Student {
   id: string;
   firstName: string;
   lastName: string;
-  gender: 'male' | 'female';
+  gender: "male" | "female";
   dateOfBirth: string;
   email: string;
   phone: string;
   enrollmentDate: string;
-  status: 'active' | 'inactive';
+  status: "active" | "inactive";
 }
 
-export interface Class {
+export interface SchoolClass {
   id: string;
   name: string;
   studentIds: string[];
+}
+
+export interface ApiList<T> {
+  data: T[];
+  total: number;
 }
